@@ -1,4 +1,4 @@
-MEDIDATA WIKI
+#MEDIDATA
 
 Welcome to the medidata wiki!
 
