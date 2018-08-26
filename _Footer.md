@@ -1,1 +1,1 @@
-copyright 2018 all right reserved
+Copyright © 2018 all right reserved - Project Time
