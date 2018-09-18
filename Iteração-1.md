@@ -1,6 +1,6 @@
-## Iteração 0
+## Iteração 1
 
-A iteração 0 compreende as seguintes atividades:
+A iteração 1 compreende as seguintes atividades:
 
 O projeto acontecerá em iterações de 2 semanas.  No final da iteração, cada membro deve entregar uma avaliação das contribuições de cada um dos membros da equipe. As respostas serão confidenciais e usadas apenas na atribuição de notas individuais dos membros da equipe. Por isso, seja honesto e justo!
 
