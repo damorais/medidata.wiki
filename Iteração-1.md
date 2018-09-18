@@ -1,4 +1,4 @@
-##Iteração 0
+## Iteração 0
 
 A iteração 0 compreende as seguintes atividades:
 
