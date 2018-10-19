@@ -10,6 +10,7 @@ Usaremos o Pivotal Tracker para acompanhar de perto o que está sendo implementa
 * indique quem é o dono (owner) de cada história; note que nós (eu e o grupo) vamos coletar métricas do Pivotal Tracker sobre quando a história foi reivindicada por um desenvolvedor, terminada, entregue, etc. Não faça isso só no final, antes da entrega da iteração! A ideia é usar o Tracker como forma de gerenciar o projeto do jeito que ele deveria ser usado na prática.
 
 Obs 1: Conforme definido na Iteração 1, também deverá ser entregue os relatórios de avaliação desta iteração.
+
 Obs 2: Nessa iteração a parte de teste deve começar a ser trabalhada.
 
 Prazo: Domingo, 07 outubro 2018, 23:55
